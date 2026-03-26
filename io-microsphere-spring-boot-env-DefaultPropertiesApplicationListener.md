@@ -84,6 +84,11 @@ com.example.CustomDefaultPropertiesPostProcessor
 
 ```java
 DefaultPropertiesApplicationListener listener = new DefaultPropertiesApplicationListener();
+  listener.onApplicationEvent(event);
+```
+
+```java
+DefaultPropertiesApplicationListener listener = new DefaultPropertiesApplicationListener();
   // Typically invoked automatically by the Spring event system:
   listener.onApplicationEvent(applicationEnvironmentPreparedEvent);
 ```
@@ -131,7 +136,7 @@ import io.microsphere.spring.boot.env.DefaultPropertiesApplicationListener;
 
 | Method | Description |
 |--------|-------------|
-| `onApplicationEvent` | Handles the `ApplicationEnvironmentPreparedEvent` by processing and merging |
+| `onApplicationEvent` | Constructs a new `DefaultPropertiesApplicationListener` with the |
 | `getOrder` | Returns the order value of this listener. Lower values have higher priority. |
 | `setOrder` | Sets the order value of this listener. Lower values have higher priority. |
 
@@ -143,6 +148,19 @@ import io.microsphere.spring.boot.env.DefaultPropertiesApplicationListener;
 public void onApplicationEvent(ApplicationEnvironmentPreparedEvent event)
 ```
 
+Constructs a new `DefaultPropertiesApplicationListener` with the
+`#DEFAULT_ORDER default order`.
+
+### Example Usage
+<pre>`DefaultPropertiesApplicationListener listener = new DefaultPropertiesApplicationListener();
+  listener.onApplicationEvent(event);
+`</pre>
+/
+public DefaultPropertiesApplicationListener() {
+this.setOrder(DEFAULT_ORDER);
+}
+
+/**
 Handles the `ApplicationEnvironmentPreparedEvent` by processing and merging
 default properties from various sources into the Spring Boot application environment.
 

@@ -61,6 +61,23 @@ app.addListeners(new BannedArtifactClassLoadingListener(app));
 app.run(args);
 ```
 
+### Method Examples
+
+#### `starting`
+
+```java
+SpringApplication app = new SpringApplication(MyApplication.class);
+  BannedArtifactClassLoadingListener listener =
+      new BannedArtifactClassLoadingListener(app, args);
+```
+
+```java
+System.setProperty("microsphere.spring.boot.banned-artifacts.enabled", "true");
+  BannedArtifactClassLoadingListener listener =
+      new BannedArtifactClassLoadingListener(app, args);
+  listener.starting(); // triggers artifact banning
+```
+
 ## Usage
 
 ### Maven Dependency
@@ -89,7 +106,24 @@ import io.microsphere.spring.boot.classloading.BannedArtifactClassLoadingListene
 
 | Method | Description |
 |--------|-------------|
-| `starting` |  |
+| `starting` | Construct a new `BannedArtifactClassLoadingListener` with the given application and arguments. |
+
+### Method Details
+
+#### `starting`
+
+```java
+public void starting()
+```
+
+Construct a new `BannedArtifactClassLoadingListener` with the given application and arguments.
+The listener is set to `Ordered#HIGHEST_PRECEDENCE` to execute as early as possible.
+
+### Example Usage
+<pre>`SpringApplication app = new SpringApplication(MyApplication.class);
+  BannedArtifactClassLoadingListener listener =
+      new BannedArtifactClassLoadingListener(app, args);
+`</pre>
 
 ---
 

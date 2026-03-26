@@ -38,6 +38,11 @@ This component is tested and compatible with the following Java versions:
 #### `onStart`
 
 ```java
+List<BindListener> listeners = Arrays.asList(listener1, listener2);
+  BindListeners composite = new BindListeners(listeners);
+```
+
+```java
 BindListeners listeners = new BindListeners(Arrays.asList(listener1, listener2));
   listeners.onStart(ConfigurationPropertyName.of("app"), Bindable.of(MyBean.class), context);
 ```
@@ -102,7 +107,7 @@ import io.microsphere.spring.boot.context.properties.bind.BindListeners;
 
 | Method | Description |
 |--------|-------------|
-| `onStart` | Delegates the `onStart` event to all registered `BindListener`s. |
+| `onStart` | Constructs a composite `BindListener` that delegates to all provided listeners. |
 | `onSuccess` | Delegates the `onSuccess` event to all registered `BindListener`s. |
 | `onCreate` | Delegates the `onCreate` event to all registered `BindListener`s. |
 | `onFailure` | Delegates the `onFailure` event to all registered `BindListener`s. |
@@ -116,11 +121,11 @@ import io.microsphere.spring.boot.context.properties.bind.BindListeners;
 public <T> void onStart(ConfigurationPropertyName name, Bindable<T> target, BindContext context)
 ```
 
-Delegates the `onStart` event to all registered `BindListener`s.
+Constructs a composite `BindListener` that delegates to all provided listeners.
 
 ### Example Usage
-<pre>`BindListeners listeners = new BindListeners(Arrays.asList(listener1, listener2));
-  listeners.onStart(ConfigurationPropertyName.of("app"), Bindable.of(MyBean.class), context);
+<pre>`List listeners = Arrays.asList(listener1, listener2);
+  BindListeners composite = new BindListeners(listeners);
 `</pre>
 
 #### `onSuccess`

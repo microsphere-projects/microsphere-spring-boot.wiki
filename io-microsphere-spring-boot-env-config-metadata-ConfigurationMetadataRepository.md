@@ -38,6 +38,11 @@ This component is tested and compatible with the following Java versions:
 #### `getPropertyGroups`
 
 ```java
+ConfigurationMetadataReader reader = new ConfigurationMetadataReader();
+  ConfigurationMetadataRepository repository = new ConfigurationMetadataRepository(reader);
+```
+
+```java
 ConfigurationMetadataRepository repository = // obtain instance
   Set<String> groupNames = repository.getPropertyGroups();
   groupNames.forEach(name -> System.out.println("Group: " + name));
@@ -140,7 +145,7 @@ import io.microsphere.spring.boot.env.config.metadata.ConfigurationMetadataRepos
 
 | Method | Description |
 |--------|-------------|
-| `getPropertyGroups` | Returns the set of all configuration property group names. |
+| `getPropertyGroups` | Constructs a new `ConfigurationMetadataRepository` backed by the given |
 | `getPropertyNames` | Returns the set of all configuration property names. |
 | `getGroups` | Returns all configuration metadata group items. |
 | `getProperties` | Returns all configuration metadata property items. |
@@ -158,12 +163,12 @@ import io.microsphere.spring.boot.env.config.metadata.ConfigurationMetadataRepos
 public Set<String> getPropertyGroups()
 ```
 
-Returns the set of all configuration property group names.
+Constructs a new `ConfigurationMetadataRepository` backed by the given
+`ConfigurationMetadataReader`.
 
 ### Example Usage
-<pre>`ConfigurationMetadataRepository repository = // obtain instance
-  Set groupNames = repository.getPropertyGroups();
-  groupNames.forEach(name -> System.out.println("Group: " + name));
+<pre>`ConfigurationMetadataReader reader = new ConfigurationMetadataReader();
+  ConfigurationMetadataRepository repository = new ConfigurationMetadataRepository(reader);
 `</pre>
 
 #### `getPropertyNames`
