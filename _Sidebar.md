@@ -56,3 +56,4 @@
 - [SpringApplicationRunListenerAdapter](io-microsphere-spring-boot-listener-SpringApplicationRunListenerAdapter)
 - [SpringApplicationUtils](io-microsphere-spring-boot-util-SpringApplicationUtils)
 - [SpringBootPropertyConstants](io-microsphere-spring-boot-constants-SpringBootPropertyConstants)
+- [SpringBootVersion](io-microsphere-spring-boot-SpringBootVersion)

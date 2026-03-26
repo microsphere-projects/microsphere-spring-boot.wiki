@@ -39,6 +39,10 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 ### microsphere-spring-boot-core
 
+**`io.microsphere.spring.boot`**
+
+- 🔢 [SpringBootVersion](io-microsphere-spring-boot-SpringBootVersion) - Enum - Since 1.0.0
+
 **`io.microsphere.spring.boot.autoconfigure`**
 
 - 📦 [ConfigurableAutoConfigurationImportFilter](io-microsphere-spring-boot-autoconfigure-ConfigurableAutoConfigurationImportFilter) - Class - Since 1.0.0
