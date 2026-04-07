@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 ## Project Information
 
-- **Current Version:** `0.2.7`
+- **Current Version:** `0.2.9-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring-boot](https://github.com/microsphere-projects/microsphere-spring-boot)
@@ -36,6 +36,32 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 - 📦 [ConfigurationMetadataEndpoint](io-microsphere-spring-boot-actuate-endpoint-ConfigurationMetadataEndpoint) - Class - Since 1.0.0
 - 📦 [ConfigurationPropertiesEndpoint](io-microsphere-spring-boot-actuate-endpoint-ConfigurationPropertiesEndpoint) - Class - Since 1.0.0
 - 📦 [WebEndpoints](io-microsphere-spring-boot-actuate-endpoint-WebEndpoints) - Class - Since 1.0.0
+
+### microsphere-spring-boot-compatible
+
+**`org.springframework.boot`**
+
+- 🔌 [BootstrapContext](org-springframework-boot-BootstrapContext) - Interface - Since 2.4.0
+- 📦 [BootstrapContextClosedEvent](org-springframework-boot-BootstrapContextClosedEvent) - Class - Since 2.4.0
+- 🔌 [BootstrapRegistry](org-springframework-boot-BootstrapRegistry) - Interface - Since 2.4.0
+- 🔌 [ConfigurableBootstrapContext](org-springframework-boot-ConfigurableBootstrapContext) - Interface - Since 2.4.0
+- 📦 [DefaultBootstrapContext](org-springframework-boot-DefaultBootstrapContext) - Class - Since 2.4.0
+
+**`org.springframework.boot.autoconfigure.jackson`**
+
+- 📦 [JacksonProperties](org-springframework-boot-autoconfigure-jackson-JacksonProperties) - Class - Since 1.2.0
+
+**`org.springframework.boot.autoconfigure.web`**
+
+- 📦 [ServerProperties](org-springframework-boot-autoconfigure-web-ServerProperties) - Class - Since 1.0.0
+
+**`org.springframework.boot.autoconfigure.web.servlet`**
+
+- 📦 [MultipartProperties](org-springframework-boot-autoconfigure-web-servlet-MultipartProperties) - Class - Since 2.0.0
+
+**`org.springframework.boot.web.servlet`**
+
+- 📦 [MultipartConfigFactory](org-springframework-boot-web-servlet-MultipartConfigFactory) - Class - Since 1.4.0
 
 ### microsphere-spring-boot-core
 

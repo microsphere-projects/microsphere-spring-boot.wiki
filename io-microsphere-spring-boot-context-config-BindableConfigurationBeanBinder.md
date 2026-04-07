@@ -29,7 +29,7 @@ public class BindableConfigurationBeanBinder implements ConfigurationBeanBinder
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.7`
+- **Current Project Version:** `0.2.9-SNAPSHOT`
 
 ## Version Compatibility
 

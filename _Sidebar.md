@@ -12,6 +12,18 @@
 - [PropertyConstants](io-microsphere-spring-boot-actuate-constants-PropertyConstants)
 - [WebEndpoints](io-microsphere-spring-boot-actuate-endpoint-WebEndpoints)
 
+**spring-boot-compatible**
+
+- [BootstrapContext](org-springframework-boot-BootstrapContext)
+- [BootstrapContextClosedEvent](org-springframework-boot-BootstrapContextClosedEvent)
+- [BootstrapRegistry](org-springframework-boot-BootstrapRegistry)
+- [ConfigurableBootstrapContext](org-springframework-boot-ConfigurableBootstrapContext)
+- [DefaultBootstrapContext](org-springframework-boot-DefaultBootstrapContext)
+- [JacksonProperties](org-springframework-boot-autoconfigure-jackson-JacksonProperties)
+- [MultipartConfigFactory](org-springframework-boot-web-servlet-MultipartConfigFactory)
+- [MultipartProperties](org-springframework-boot-autoconfigure-web-servlet-MultipartProperties)
+- [ServerProperties](org-springframework-boot-autoconfigure-web-ServerProperties)
+
 **spring-boot-core**
 
 - [ArtifactsCollisionDiagnosisListener](io-microsphere-spring-boot-diagnostics-ArtifactsCollisionDiagnosisListener)
