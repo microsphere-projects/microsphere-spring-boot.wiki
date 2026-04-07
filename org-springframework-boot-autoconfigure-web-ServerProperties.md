@@ -71,15 +71,15 @@ import org.springframework.boot.autoconfigure.web.ServerProperties;
 | `getServlet` |  |
 | `getReactive` |  |
 | `getTomcat` |  |
-| `getJetty` |  |
-| `getNetty` |  |
-| `getUndertow` |  |
-| `getForwardHeadersStrategy` |  |
-| `setForwardHeadersStrategy` |  |
 | `getContextPath` |  |
 | `setContextPath` |  |
 | `getApplicationDisplayName` |  |
 | `setApplicationDisplayName` |  |
+| `isRegisterDefaultServlet` |  |
+| `setRegisterDefaultServlet` |  |
+| `getSession` |  |
+| `getTimeout` |  |
+| `setTimeout` |  |
 
 ---
 
