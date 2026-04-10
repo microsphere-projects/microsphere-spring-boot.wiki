@@ -27,7 +27,7 @@ public interface DefaultPropertiesPostProcessor extends Ordered
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.10-SNAPSHOT`
+- **Current Project Version:** `0.2.11-SNAPSHOT`
 
 ## Version Compatibility
 
