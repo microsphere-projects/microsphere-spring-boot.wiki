@@ -25,7 +25,7 @@ public abstract class OnceApplicationPreparedEventListener implements Applicatio
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.11-SNAPSHOT`
+- **Current Project Version:** `0.2.12-SNAPSHOT`
 
 ## Version Compatibility
 

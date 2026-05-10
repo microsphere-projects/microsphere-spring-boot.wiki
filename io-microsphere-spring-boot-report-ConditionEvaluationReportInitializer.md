@@ -11,7 +11,7 @@
 ### Declaration
 
 ```java
-public class ConditionEvaluationReportInitializer implements ApplicationContextInitializer
+public class ConditionEvaluationReportInitializer implements ApplicationContextInitializer<ConfigurableApplicationContext>
 ```
 
 **Author:** Mercy
@@ -19,7 +19,7 @@ public class ConditionEvaluationReportInitializer implements ApplicationContextI
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.11-SNAPSHOT`
+- **Current Project Version:** `0.2.12-SNAPSHOT`
 
 ## Version Compatibility
 

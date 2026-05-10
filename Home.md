@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 ## Project Information
 
-- **Current Version:** `0.2.11-SNAPSHOT`
+- **Current Version:** `0.2.12-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring-boot](https://github.com/microsphere-projects/microsphere-spring-boot)
@@ -96,6 +96,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 **`io.microsphere.spring.boot.context.config`**
 
+- 📦 [AutoRegistrationBeanInitializer](io-microsphere-spring-boot-context-config-AutoRegistrationBeanInitializer) - Class - Since 1.0.0
 - 📦 [BindableConfigurationBeanBinder](io-microsphere-spring-boot-context-config-BindableConfigurationBeanBinder) - Class - Since 1.0.0
 
 **`io.microsphere.spring.boot.context.properties`**
