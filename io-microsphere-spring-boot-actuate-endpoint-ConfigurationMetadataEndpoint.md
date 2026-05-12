@@ -20,7 +20,7 @@ public class ConfigurationMetadataEndpoint
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.12-SNAPSHOT`
+- **Current Project Version:** `0.2.13-SNAPSHOT`
 
 ## Version Compatibility
 
