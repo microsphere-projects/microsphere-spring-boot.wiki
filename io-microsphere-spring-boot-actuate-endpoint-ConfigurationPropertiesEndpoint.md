@@ -123,7 +123,7 @@ implementing `OperationResponseBody` for actuator endpoint serialization.
 /
 public static class ConfigurationPropertiesDescriptor implements OperationResponseBody {
 
-private final List configurationProperties = new LinkedList<>();
+private final List configurationProperties = newLinkedList();
 
 /**
 Returns the accumulated list of `ConfigurationProperty` instances.
