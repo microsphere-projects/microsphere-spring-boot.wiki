@@ -22,7 +22,7 @@ public class ListenableConfigurationPropertiesBindHandlerAdvisor implements Conf
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.13-SNAPSHOT`
+- **Current Project Version:** `0.2.15-SNAPSHOT`
 
 ## Version Compatibility
 
