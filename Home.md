@@ -169,6 +169,20 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 - 📦 [SpringApplicationUtils](io-microsphere-spring-boot-util-SpringApplicationUtils) - Class - Since 1.0.0
 
+### microsphere-spring-boot-webmvc
+
+**`io.microsphere.spring.boot.webmvc.autoconfigure`**
+
+- 📦 [WebMvcAutoConfiguration](io-microsphere-spring-boot-webmvc-autoconfigure-WebMvcAutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.spring.boot.webmvc.autoconfigure.condition`**
+
+- 🏷️ [ConditionalOnWebMvcAvailable](io-microsphere-spring-boot-webmvc-autoconfigure-condition-ConditionalOnWebMvcAvailable) - Annotation - Since 1.0.0
+
+**`io.microsphere.spring.boot.webmvc.constants`**
+
+- 🔌 [PropertyConstants](io-microsphere-spring-boot-webmvc-constants-PropertyConstants) - Interface - Since 1.0.0
+
 ## Quick Links
 
 - [Getting Started](https://github.com/microsphere-projects/microsphere-spring-boot#getting-started)
