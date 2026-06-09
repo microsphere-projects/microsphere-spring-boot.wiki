@@ -53,6 +53,16 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.spring.boot.webmvc.autoconfigure.WebMvcAutoConfiguration;
 ```
 
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `contentCachingFilter` |  |
+| `contentNegotiationManagerWebMvcConfigurer` |  |
+| `exclusiveViewResolverApplicationListener` |  |
+
 ## See Also
 
 - `org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration`
