@@ -173,7 +173,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 **`io.microsphere.spring.boot.webmvc.autoconfigure`**
 
-- 📦 [WebMvcAutoConfiguration](io-microsphere-spring-boot-webmvc-autoconfigure-WebMvcAutoConfiguration) - Class - Since 1.0.0
+- 📦 [WebMvcAutoConfiguration](io-microsphere-spring-boot-webmvc-autoconfigure-WebMvcAutoConfiguration) - Class
 
 **`io.microsphere.spring.boot.webmvc.autoconfigure.condition`**
 

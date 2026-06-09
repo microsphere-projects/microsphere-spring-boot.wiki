@@ -1,12 +1,12 @@
 # WebMvcAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-spring-boot-webmvc` | **Package:** `io.microsphere.spring.boot.webmvc.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-spring-boot-webmvc` | **Package:** `io.microsphere.spring.boot.webmvc.autoconfigure`
 
 > **Source:** [`microsphere-spring-boot-webmvc/src/main/java/io/microsphere/spring/boot/webmvc/autoconfigure/WebMvcAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-spring-boot/blob/main/microsphere-spring-boot-webmvc/src/main/java/io/microsphere/spring/boot/webmvc/autoconfigure/WebMvcAutoConfiguration.java)
 
 ## Overview
 
-MicroSphere Spring Boot WebMVC Auto-Configuration
+`WebMvcAutoConfiguration` is a class in the `io.microsphere.spring.boot.webmvc.autoconfigure` package of the `microsphere-spring-boot-webmvc` module.
 
 ### Declaration
 
@@ -14,11 +14,9 @@ MicroSphere Spring Boot WebMVC Auto-Configuration
 public class WebMvcAutoConfiguration
 ```
 
-**Author:** Mercy
-
 ## Version Information
 
-- **Introduced in:** `1.0.0`
+- **Introduced in:** `0.2.20-SNAPSHOT` (current)
 - **Current Project Version:** `0.2.20-SNAPSHOT`
 
 ## Version Compatibility
@@ -62,10 +60,6 @@ import io.microsphere.spring.boot.webmvc.autoconfigure.WebMvcAutoConfiguration;
 | `contentCachingFilter` |  |
 | `contentNegotiationManagerWebMvcConfigurer` |  |
 | `exclusiveViewResolverApplicationListener` |  |
-
-## See Also
-
-- `org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration`
 
 ---
 
