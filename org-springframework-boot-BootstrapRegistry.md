@@ -38,7 +38,7 @@ public interface BootstrapRegistry
 ## Version Information
 
 - **Introduced in:** `2.4.0`
-- **Current Project Version:** `0.2.20-SNAPSHOT`
+- **Current Project Version:** `0.2.21-SNAPSHOT`
 
 ## Version Compatibility
 
