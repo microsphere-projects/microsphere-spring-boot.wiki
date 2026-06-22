@@ -19,7 +19,7 @@ public class OriginTrackedConfigurationPropertyInitializer implements BeanFactor
 ## Version Information
 
 - **Introduced in:** `ApplicationContextInitializer`
-- **Current Project Version:** `0.2.21-SNAPSHOT`
+- **Current Project Version:** `0.2.23-SNAPSHOT`
 
 ## Version Compatibility
 
