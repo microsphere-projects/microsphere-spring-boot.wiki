@@ -6,7 +6,7 @@
 
 ## Overview
 
-`ConfigurationProperties @ConfigurationProperties` Auto Configuration
+`ConfigurationProperties @ConfigurationProperties` Auto-Configuration
 
 ### Declaration
 
@@ -56,6 +56,7 @@ import io.microsphere.spring.boot.context.autoconfigure.ConfigurationPropertiesA
 ## See Also
 
 - `org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration`
+- `EnableConfigurationPropertiesExtension`
 
 ---
 
