@@ -11,7 +11,7 @@
 ### Declaration
 
 ```java
-public class OriginTrackedConfigurationPropertyInitializer implements BeanFactoryListenerAdapter, ApplicationContextInitializer<ConfigurableApplicationContext>
+public class OriginTrackedConfigurationPropertyInitializer extends ConfigurableApplicationContextInitializer implements BeanFactoryListenerAdapter
 ```
 
 **Author:** Mercy
@@ -35,15 +35,13 @@ This component is tested and compatible with the following Java versions:
 
 ### Method Examples
 
-#### `initialize`
+#### `onBeanFactoryConfigurationFrozen`
 
 ```java
 OriginTrackedConfigurationPropertyInitializer initializer =
       new OriginTrackedConfigurationPropertyInitializer();
   initializer.initialize(applicationContext);
 ```
-
-#### `onBeanFactoryConfigurationFrozen`
 
 ```java
 // Typically invoked by the Spring framework lifecycle:
@@ -80,15 +78,14 @@ import io.microsphere.spring.boot.env.config.OriginTrackedConfigurationPropertyI
 
 | Method | Description |
 |--------|-------------|
-| `initialize` | Initializes the application context by storing references and registering this instance |
-| `onBeanFactoryConfigurationFrozen` | Callback invoked when the bean factory configuration is frozen. This override |
+| `onBeanFactoryConfigurationFrozen` | Initializes the application context by storing references and registering this instance |
 
 ### Method Details
 
-#### `initialize`
+#### `onBeanFactoryConfigurationFrozen`
 
 ```java
-public void initialize(ConfigurableApplicationContext applicationContext)
+public void onBeanFactoryConfigurationFrozen(ConfigurableListableBeanFactory beanFactory)
 ```
 
 Initializes the application context by storing references and registering this instance
@@ -99,22 +96,6 @@ and registers this initializer for later bean factory lifecycle callbacks.
 <pre>`OriginTrackedConfigurationPropertyInitializer initializer =
       new OriginTrackedConfigurationPropertyInitializer();
   initializer.initialize(applicationContext);
-`</pre>
-
-#### `onBeanFactoryConfigurationFrozen`
-
-```java
-public void onBeanFactoryConfigurationFrozen(ConfigurableListableBeanFactory beanFactory)
-```
-
-Callback invoked when the bean factory configuration is frozen. This override
-triggers the replacement of non-origin-tracked property sources with origin-tracked versions.
-
-### Example Usage
-<pre>`// Typically invoked by the Spring framework lifecycle:
-  OriginTrackedConfigurationPropertyInitializer initializer =
-      new OriginTrackedConfigurationPropertyInitializer();
-  initializer.onBeanFactoryConfigurationFrozen(beanFactory);
 `</pre>
 
 ## See Also
