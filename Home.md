@@ -94,6 +94,10 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 - 📦 [OnceApplicationPreparedEventListener](io-microsphere-spring-boot-context-OnceApplicationPreparedEventListener) - Class - Since 1.0.0
 - 📦 [OnceMainApplicationPreparedEventListener](io-microsphere-spring-boot-context-OnceMainApplicationPreparedEventListener) - Class - Since 1.0.0
 
+**`io.microsphere.spring.boot.context.autoconfigure`**
+
+- 📦 [ConfigurationPropertiesAutoConfiguration](io-microsphere-spring-boot-context-autoconfigure-ConfigurationPropertiesAutoConfiguration) - Class - Since 1.0.0
+
 **`io.microsphere.spring.boot.context.config`**
 
 - 📦 [BindableConfigurationBeanBinder](io-microsphere-spring-boot-context-config-BindableConfigurationBeanBinder) - Class - Since 1.0.0
@@ -102,6 +106,11 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 - 📦 [ConfigurationPropertiesBeanInfo](io-microsphere-spring-boot-context-properties-ConfigurationPropertiesBeanInfo) - Class - Since 1.0.0
 - 📦 [ListenableConfigurationPropertiesBindHandlerAdvisor](io-microsphere-spring-boot-context-properties-ListenableConfigurationPropertiesBindHandlerAdvisor) - Class - Since 1.0.0
+
+**`io.microsphere.spring.boot.context.properties.annotation`**
+
+- 🏷️ [EnableConfigurationPropertiesExtension](io-microsphere-spring-boot-context-properties-annotation-EnableConfigurationPropertiesExtension) - Annotation - Since 1.0.0
+- 📦 [EnableConfigurationPropertiesExtensionRegistrar](io-microsphere-spring-boot-context-properties-annotation-EnableConfigurationPropertiesExtensionRegistrar) - Class - Since 1.0.0
 
 **`io.microsphere.spring.boot.context.properties.bind`**
 

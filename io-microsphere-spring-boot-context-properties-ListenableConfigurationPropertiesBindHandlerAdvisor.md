@@ -14,7 +14,7 @@
 ### Declaration
 
 ```java
-public class ListenableConfigurationPropertiesBindHandlerAdvisor implements ConfigurationPropertiesBindHandlerAdvisor, BeanFactoryAware
+public class ListenableConfigurationPropertiesBindHandlerAdvisor implements ConfigurationPropertiesBindHandlerAdvisor,
 ```
 
 **Author:** Mercy
@@ -108,6 +108,8 @@ import io.microsphere.spring.boot.context.properties.ListenableConfigurationProp
 |--------|-------------|
 | `apply` | Applies this advisor by wrapping the given `BindHandler` with a |
 | `setBeanFactory` | Sets the `BeanFactory` used to discover `BindListener` beans. |
+| `setOrder` | Set the order for this `Ordered` component. |
+| `getOrder` |  |
 
 ### Method Details
 
