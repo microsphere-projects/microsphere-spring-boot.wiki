@@ -29,7 +29,6 @@
 - [ArtifactsCollisionDiagnosisListener](io-microsphere-spring-boot-diagnostics-ArtifactsCollisionDiagnosisListener)
 - [ArtifactsCollisionException](io-microsphere-spring-boot-diagnostics-ArtifactsCollisionException)
 - [ArtifactsCollisionFailureAnalyzer](io-microsphere-spring-boot-diagnostics-ArtifactsCollisionFailureAnalyzer)
-- [AutoRegistrationBeanInitializer](io-microsphere-spring-boot-context-config-AutoRegistrationBeanInitializer)
 - [BannedArtifactClassLoadingListener](io-microsphere-spring-boot-classloading-BannedArtifactClassLoadingListener)
 - [BindHandlerUtils](io-microsphere-spring-boot-context-properties-bind-util-BindHandlerUtils)
 - [BindListener](io-microsphere-spring-boot-context-properties-bind-BindListener)

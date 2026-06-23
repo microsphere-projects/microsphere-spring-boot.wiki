@@ -19,7 +19,7 @@ public class DefaultBootstrapContext implements ConfigurableBootstrapContext
 ## Version Information
 
 - **Introduced in:** `2.4.0`
-- **Current Project Version:** `0.2.23-SNAPSHOT`
+- **Current Project Version:** `0.2.24-SNAPSHOT`
 
 ## Version Compatibility
 
