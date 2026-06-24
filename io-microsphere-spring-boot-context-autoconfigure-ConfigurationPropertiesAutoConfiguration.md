@@ -56,6 +56,7 @@ import io.microsphere.spring.boot.context.autoconfigure.ConfigurationPropertiesA
 ## See Also
 
 - `org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration`
+- `EnableConfigurationProperties`
 - `EnableConfigurationPropertiesExtension`
 
 ---
