@@ -20,7 +20,7 @@ public class EventPublishingConfigurationPropertiesBeanPropertyChangedListener i
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.24-SNAPSHOT`
+- **Current Project Version:** `0.2.25-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -53,12 +53,6 @@ EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...
 ```
 
 #### `postProcessBeanFactory`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.initConfigurationPropertiesBeanContext(
-      ConfigurationPropertyName.of("app"), Bindable.of(MyProps.class), context);
-```
 
 ```java
 EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
@@ -129,7 +123,7 @@ import io.microsphere.spring.boot.context.properties.bind.EventPublishingConfigu
 |--------|-------------|
 | `onStart` | Handles the start of a binding operation. During initial binding, initializes the |
 | `onSuccess` | Handles a successful binding operation. After initial binding is complete, detects property |
-| `postProcessBeanFactory` | Initializes a `ConfigurationPropertiesBeanContext` for the given |
+| `postProcessBeanFactory` | Sets a property on the `ConfigurationPropertiesBeanContext` when a bound property |
 | `setApplicationContext` | Sets the `ApplicationContext`, which must be a `ConfigurableApplicationContext`, |
 | `afterSingletonsInstantiated` | Called after all singleton beans have been instantiated, marking that initial binding |
 | `isBound` | Returns whether the initial binding of all singleton beans has been completed. |
@@ -172,13 +166,14 @@ changes and publishes `ConfigurationPropertiesBeanPropertyChangedEvent`s.
 public void postProcessBeanFactory(ConfigurableListableBeanFactory beanFactory)
 ```
 
-Initializes a `ConfigurationPropertiesBeanContext` for the given
-`ConfigurationProperties @ConfigurationProperties` bean if at root binding depth.
+Sets a property on the `ConfigurationPropertiesBeanContext` when a bound property
+change is detected. Publishes an event if the value has changed.
 
 ### Example Usage
 <pre>`EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.initConfigurationPropertiesBeanContext(
-      ConfigurationPropertyName.of("app"), Bindable.of(MyProps.class), context);
+  listener.setConfigurationPropertiesBeanProperty(
+      ConfigurationPropertyName.of("app.name"),
+      Bindable.of(String.class), context, "newValue");
 `</pre>
 
 #### `setApplicationContext`

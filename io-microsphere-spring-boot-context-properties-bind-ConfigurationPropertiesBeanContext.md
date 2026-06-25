@@ -19,7 +19,7 @@ class ConfigurationPropertiesBeanContext
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.24-SNAPSHOT`
+- **Current Project Version:** `0.2.25-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -35,28 +35,6 @@ This component is tested and compatible with the following Java versions:
 
 ### Method Examples
 
-#### `setProperty`
-
-```java
-ConfigurationPropertiesBeanContext ctx = new ConfigurationPropertiesBeanContext(
-      MyProps.class, annotation, "app", applicationContext);
-  MyProps bean = applicationContext.getBean(MyProps.class);
-  ctx.initialize(bean);
-```
-
-```java
-ConfigurationPropertiesBeanContext ctx = ...;
-  ConfigurationProperty property = context.getConfigurationProperty();
-  ctx.setProperty(property, "newValue");
-```
-
-#### `getPrefix`
-
-```java
-ConfigurationPropertiesBeanContext ctx = ...;
-  String prefix = ctx.getPrefix(); // e.g. "app.datasource"
-```
-
 #### `getBeanClass`
 
 ```java
@@ -64,11 +42,18 @@ ConfigurationPropertiesBeanContext ctx = ...;
   Class<?> beanClass = ctx.getBeanClass(); // e.g. MyProps.class
 ```
 
-#### `getPropertyValue`
+#### `getAnnotation`
 
 ```java
 ConfigurationPropertiesBeanContext ctx = ...;
-  Object value = ctx.getPropertyValue("name"); // e.g. "myApp"
+  ConfigurationProperties annotation = ctx.getAnnotation();
+```
+
+#### `getPrefix`
+
+```java
+ConfigurationPropertiesBeanContext ctx = ...;
+  String prefix = ctx.getPrefix(); // e.g. "app.datasource"
 ```
 
 #### `getInitializedBean`
@@ -106,13 +91,61 @@ import io.microsphere.spring.boot.context.properties.bind.ConfigurationPropertie
 
 | Method | Description |
 |--------|-------------|
-| `setProperty` | Constructor |
+| `getBeanClass` | The `Class#getName() class name` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty` |
+| `getAnnotation` | Returns the `ConfigurationProperties @ConfigurationProperties` annotation. |
 | `getPrefix` | Returns the property name prefix for the `ConfigurationProperties @ConfigurationProperties` bean. |
-| `getBeanClass` | Returns the class of the `ConfigurationProperties @ConfigurationProperties` bean. |
-| `getPropertyValue` | Returns the current value of the specified property from the initialized bean. |
 | `getInitializedBean` | Returns the initialized bean instance that mirrors the original bean's property values. |
 
 ### Method Details
+
+#### `getBeanClass`
+
+```java
+public Class<?> getBeanClass()
+```
+
+The `Class#getName() class name` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty`
+/
+private static final String BEAN_PROPERTY_CLASS_NAME = "org.springframework.boot.context.properties.bind.JavaBeanBinder$BeanProperty";
+
+private static final ClassLoader classLoader = ConfigurationProperties.class.getClassLoader();
+
+/**
+The `Class` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty`
+/
+private static final Class BEAN_PROPERTY_CLASS = loadClass(classLoader, BEAN_PROPERTY_CLASS_NAME);
+
+private final ResolvableType beanType;
+
+private final ConfigurationProperties annotation;
+
+private final String prefix;
+
+private final ConfigurableApplicationContext context;
+
+/**
+The `ConfigurationPropertiesBeanProperty` map which key is the `ConfigurationPropertyName` and
+value is the `ConfigurationPropertiesBeanProperty`.
+/
+private final Map beanProperties;
+
+private volatile Object initializedBean;
+
+/**
+Constructor
+
+#### `getAnnotation`
+
+```java
+public ConfigurationProperties getAnnotation()
+```
+
+Returns the `ConfigurationProperties @ConfigurationProperties` annotation.
+
+### Example Usage
+<pre>`ConfigurationPropertiesBeanContext ctx = ...;
+  ConfigurationProperties annotation = ctx.getAnnotation();
+`</pre>
 
 #### `getPrefix`
 
@@ -125,32 +158,6 @@ Returns the property name prefix for the `ConfigurationProperties @Configuration
 ### Example Usage
 <pre>`ConfigurationPropertiesBeanContext ctx = ...;
   String prefix = ctx.getPrefix(); // e.g. "app.datasource"
-`</pre>
-
-#### `getBeanClass`
-
-```java
-public Class<?> getBeanClass()
-```
-
-Returns the class of the `ConfigurationProperties @ConfigurationProperties` bean.
-
-### Example Usage
-<pre>`ConfigurationPropertiesBeanContext ctx = ...;
-  Class beanClass = ctx.getBeanClass(); // e.g. MyProps.class
-`</pre>
-
-#### `getPropertyValue`
-
-```java
-public Object getPropertyValue(String name)
-```
-
-Returns the current value of the specified property from the initialized bean.
-
-### Example Usage
-<pre>`ConfigurationPropertiesBeanContext ctx = ...;
-  Object value = ctx.getPropertyValue("name"); // e.g. "myApp"
 `</pre>
 
 #### `getInitializedBean`

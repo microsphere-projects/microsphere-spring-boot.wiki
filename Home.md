@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 ## Project Information
 
-- **Current Version:** `0.2.24-SNAPSHOT`
+- **Current Version:** `0.2.25-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring-boot](https://github.com/microsphere-projects/microsphere-spring-boot)
@@ -117,6 +117,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 - 🔌 [BindListener](io-microsphere-spring-boot-context-properties-bind-BindListener) - Interface - Since 1.0.0
 - 📦 [BindListeners](io-microsphere-spring-boot-context-properties-bind-BindListeners) - Class - Since 1.0.0
 - 📦 [ConfigurationPropertiesBeanContext](io-microsphere-spring-boot-context-properties-bind-ConfigurationPropertiesBeanContext) - Class - Since 1.0.0
+- 📦 [ConfigurationPropertiesBeanProperty](io-microsphere-spring-boot-context-properties-bind-ConfigurationPropertiesBeanProperty) - Class - Since 1.0.0
 - 📦 [ConfigurationPropertiesBeanPropertyChangedEvent](io-microsphere-spring-boot-context-properties-bind-ConfigurationPropertiesBeanPropertyChangedEvent) - Class - Since 1.0.0
 - 📦 [EventPublishingConfigurationPropertiesBeanPropertyChangedListener](io-microsphere-spring-boot-context-properties-bind-EventPublishingConfigurationPropertiesBeanPropertyChangedListener) - Class - Since 1.0.0
 - 📦 [ListenableBindHandlerAdapter](io-microsphere-spring-boot-context-properties-bind-ListenableBindHandlerAdapter) - Class - Since 1.0.0

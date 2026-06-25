@@ -19,7 +19,7 @@ public class ConfigurationPropertiesBeanPropertyChangedEvent<T> extends BeanProp
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.24-SNAPSHOT`
+- **Current Project Version:** `0.2.25-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -30,25 +30,6 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
-
-## Examples
-
-### Method Examples
-
-#### `getConfigurationProperty`
-
-```java
-ConfigurationProperty configProp = ...; // from BindContext
-  ConfigurationPropertiesBeanPropertyChangedEvent<MyProps> event =
-      new ConfigurationPropertiesBeanPropertyChangedEvent<>(
-          myPropsBean, "name", "oldName", "newName", configProp);
-```
-
-```java
-ConfigurationPropertiesBeanPropertyChangedEvent<?> event = ...;
-  ConfigurationProperty property = event.getConfigurationProperty();
-  System.out.println("Changed property source: " + property.getOrigin());
-```
 
 ## Usage
 
@@ -78,9 +59,19 @@ import io.microsphere.spring.boot.context.properties.bind.ConfigurationPropertie
 
 | Method | Description |
 |--------|-------------|
-| `getConfigurationProperty` | Constructs a new event indicating that a configuration property bound to a |
+| `getPropertyType` | Constructs a new event indicating that a configuration property bound to a |
+| `getConfigurationProperty` | Returns the `ConfigurationProperty` associated with the property change. |
 
 ### Method Details
+
+#### `getPropertyType`
+
+```java
+public ResolvableType getPropertyType()
+```
+
+Constructs a new event indicating that a configuration property bound to a
+`ConfigurationProperties @ConfigurationProperties` bean has changed.
 
 #### `getConfigurationProperty`
 
@@ -88,15 +79,7 @@ import io.microsphere.spring.boot.context.properties.bind.ConfigurationPropertie
 public ConfigurationProperty getConfigurationProperty()
 ```
 
-Constructs a new event indicating that a configuration property bound to a
-`ConfigurationProperties @ConfigurationProperties` bean has changed.
-
-### Example Usage
-<pre>`ConfigurationProperty configProp = ...; // from BindContext
-  ConfigurationPropertiesBeanPropertyChangedEvent event =
-      new ConfigurationPropertiesBeanPropertyChangedEvent<>(
-          myPropsBean, "name", "oldName", "newName", configProp);
-`</pre>
+Returns the `ConfigurationProperty` associated with the property change.
 
 ## See Also
 

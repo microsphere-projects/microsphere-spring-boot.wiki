@@ -19,7 +19,7 @@ public abstract class ConfigurationPropertyUtils
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.24-SNAPSHOT`
+- **Current Project Version:** `0.2.25-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -86,6 +86,7 @@ import io.microsphere.spring.boot.context.properties.source.util.ConfigurationPr
 | Method | Description |
 |--------|-------------|
 | `getPrefix` | Get the prefix of the specified `ConfigurationPropertyName` |
+| `getSource` |  |
 | `toDashedForm` | Return the specified Java Bean property name in dashed form. |
 
 ### Method Details
@@ -93,7 +94,7 @@ import io.microsphere.spring.boot.context.properties.source.util.ConfigurationPr
 #### `getPrefix`
 
 ```java
-public static final String getPrefix(ConfigurationPropertyName name, BindContext context)
+public static String getPrefix(ConfigurationPropertyName name, BindContext context)
 ```
 
 Get the prefix of the specified `ConfigurationPropertyName`

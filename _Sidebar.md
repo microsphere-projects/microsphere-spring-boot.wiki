@@ -47,6 +47,7 @@
 - [ConfigurationPropertiesAutoConfiguration](io-microsphere-spring-boot-context-autoconfigure-ConfigurationPropertiesAutoConfiguration)
 - [ConfigurationPropertiesBeanContext](io-microsphere-spring-boot-context-properties-bind-ConfigurationPropertiesBeanContext)
 - [ConfigurationPropertiesBeanInfo](io-microsphere-spring-boot-context-properties-ConfigurationPropertiesBeanInfo)
+- [ConfigurationPropertiesBeanProperty](io-microsphere-spring-boot-context-properties-bind-ConfigurationPropertiesBeanProperty)
 - [ConfigurationPropertiesBeanPropertyChangedEvent](io-microsphere-spring-boot-context-properties-bind-ConfigurationPropertiesBeanPropertyChangedEvent)
 - [ConfigurationPropertiesUtils](io-microsphere-spring-boot-context-properties-util-ConfigurationPropertiesUtils)
 - [ConfigurationPropertyUtils](io-microsphere-spring-boot-context-properties-source-util-ConfigurationPropertyUtils)
