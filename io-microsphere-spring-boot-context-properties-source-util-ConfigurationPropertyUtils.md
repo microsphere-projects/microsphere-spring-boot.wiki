@@ -87,6 +87,7 @@ import io.microsphere.spring.boot.context.properties.source.util.ConfigurationPr
 |--------|-------------|
 | `getPrefix` | The `Class#getName() class name` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty` |
 | `getSource` | Get the source of the specified `ConfigurationPropertyName` |
+| `getParent` | Return the parent of this `ConfigurationPropertyName` or |
 | `toDashedForm` | Return the specified Java Bean property name in dashed form. |
 | `newConfigurationPropertiesBeanProperty` | Create a new `ConfigurationPropertiesBeanProperty` from the specified `Bindable` |
 
@@ -129,6 +130,15 @@ public static String getSource(ConfigurationPropertyName name)
 ```
 
 Get the source of the specified `ConfigurationPropertyName`
+
+#### `getParent`
+
+```java
+public static ConfigurationPropertyName getParent(ConfigurationPropertyName name)
+```
+
+Return the parent of this `ConfigurationPropertyName` or
+`ConfigurationPropertyName#EMPTY` if there is no parent.
 
 #### `toDashedForm`
 
