@@ -36,30 +36,7 @@ This component is tested and compatible with the following Java versions:
 
 ### Method Examples
 
-#### `onStart`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.onStart(ConfigurationPropertyName.of("app"),
-      Bindable.of(MyProps.class), context);
-```
-
-#### `onSuccess`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.onSuccess(ConfigurationPropertyName.of("app.name"),
-      Bindable.of(String.class), context, "newValue");
-```
-
 #### `postProcessBeanFactory`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.setConfigurationPropertiesBeanProperty(
-      ConfigurationPropertyName.of("app.name"),
-      Bindable.of(String.class), context, "newValue");
-```
 
 ```java
 EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener =
@@ -139,12 +116,6 @@ public <T> void onStart(ConfigurationPropertyName name, Bindable<T> target, Bind
 Handles the start of a binding operation. During initial binding, initializes the
 `ConfigurationPropertiesBeanContext` for the target bean.
 
-### Example Usage
-<pre>`EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.onStart(ConfigurationPropertyName.of("app"),
-      Bindable.of(MyProps.class), context);
-`</pre>
-
 #### `onSuccess`
 
 ```java
@@ -154,12 +125,6 @@ public void onSuccess(ConfigurationPropertyName name, Bindable<?> target, BindCo
 Handles a successful binding operation. After initial binding is complete, detects property
 changes and publishes `ConfigurationPropertiesBeanPropertyChangedEvent`s.
 
-### Example Usage
-<pre>`EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.onSuccess(ConfigurationPropertyName.of("app.name"),
-      Bindable.of(String.class), context, "newValue");
-`</pre>
-
 #### `postProcessBeanFactory`
 
 ```java
@@ -168,13 +133,6 @@ public void postProcessBeanFactory(ConfigurableListableBeanFactory beanFactory)
 
 Sets a property on the `ConfigurationPropertiesBeanContext` when a bound property
 change is detected. Publishes an event if the value has changed.
-
-### Example Usage
-<pre>`EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  listener.setConfigurationPropertiesBeanProperty(
-      ConfigurationPropertyName.of("app.name"),
-      Bindable.of(String.class), context, "newValue");
-`</pre>
 
 #### `setApplicationContext`
 
