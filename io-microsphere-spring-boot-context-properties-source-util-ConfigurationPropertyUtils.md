@@ -85,9 +85,10 @@ import io.microsphere.spring.boot.context.properties.source.util.ConfigurationPr
 
 | Method | Description |
 |--------|-------------|
-| `getPrefix` | Get the prefix of the specified `ConfigurationPropertyName` |
-| `getSource` |  |
+| `getPrefix` | The `Class#getName() class name` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty` |
+| `getSource` | Get the source of the specified `ConfigurationPropertyName` |
 | `toDashedForm` | Return the specified Java Bean property name in dashed form. |
+| `newConfigurationPropertiesBeanProperty` | Create a new `ConfigurationPropertiesBeanProperty` from the specified `Bindable` |
 
 ### Method Details
 
@@ -97,6 +98,18 @@ import io.microsphere.spring.boot.context.properties.source.util.ConfigurationPr
 public static String getPrefix(ConfigurationPropertyName name, BindContext context)
 ```
 
+The `Class#getName() class name` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty`
+/
+private static final String BEAN_PROPERTY_CLASS_NAME = "org.springframework.boot.context.properties.bind.JavaBeanBinder$BeanProperty";
+
+private static final ClassLoader classLoader = ConfigurationProperties.class.getClassLoader();
+
+/**
+The `Class` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty`
+/
+private static final Class BEAN_PROPERTY_CLASS = loadClass(classLoader, BEAN_PROPERTY_CLASS_NAME);
+
+/**
 Get the prefix of the specified `ConfigurationPropertyName`
 
 ### Example Usage
@@ -108,6 +121,14 @@ ConfigurationPropertyName name2 = ConfigurationPropertyName.of("spring.datasourc
 BindContext context2 = ...; // assume depth = 1
 String prefix2 = getPrefix(name2, context2); // returns "spring.datasource"
 `</pre>
+
+#### `getSource`
+
+```java
+public static String getSource(ConfigurationPropertyName name)
+```
+
+Get the source of the specified `ConfigurationPropertyName`
 
 #### `toDashedForm`
 
@@ -124,6 +145,14 @@ String result3 = toDashedForm("URL");          // returns "url"
 String result4 = toDashedForm("myURL");        // returns "my-url"
 String result5 = toDashedForm("user_name");    // returns "user-name"
 `</pre>
+
+#### `newConfigurationPropertiesBeanProperty`
+
+```java
+public static ConfigurationPropertiesBeanProperty newConfigurationPropertiesBeanProperty(Bindable<?> bindable)
+```
+
+Create a new `ConfigurationPropertiesBeanProperty` from the specified `Bindable`
 
 ## See Also
 

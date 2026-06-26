@@ -91,7 +91,7 @@ import io.microsphere.spring.boot.context.properties.bind.ConfigurationPropertie
 
 | Method | Description |
 |--------|-------------|
-| `getBeanClass` | The `Class#getName() class name` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty` |
+| `getBeanClass` | The `ConfigurationPropertiesBeanProperty` map which key is the `ConfigurationPropertyName` and |
 | `getAnnotation` | Returns the `ConfigurationProperties @ConfigurationProperties` annotation. |
 | `getPrefix` | Returns the property name prefix for the `ConfigurationProperties @ConfigurationProperties` bean. |
 | `getInitializedBean` | Returns the initialized bean instance that mirrors the original bean's property values. |
@@ -104,26 +104,6 @@ import io.microsphere.spring.boot.context.properties.bind.ConfigurationPropertie
 public Class<?> getBeanClass()
 ```
 
-The `Class#getName() class name` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty`
-/
-private static final String BEAN_PROPERTY_CLASS_NAME = "org.springframework.boot.context.properties.bind.JavaBeanBinder$BeanProperty";
-
-private static final ClassLoader classLoader = ConfigurationProperties.class.getClassLoader();
-
-/**
-The `Class` of `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty`
-/
-private static final Class BEAN_PROPERTY_CLASS = loadClass(classLoader, BEAN_PROPERTY_CLASS_NAME);
-
-private final ResolvableType beanType;
-
-private final ConfigurationProperties annotation;
-
-private final String prefix;
-
-private final ConfigurableApplicationContext context;
-
-/**
 The `ConfigurationPropertiesBeanProperty` map which key is the `ConfigurationPropertyName` and
 value is the `ConfigurationPropertiesBeanProperty`.
 /
@@ -172,6 +152,12 @@ Returns the initialized bean instance that mirrors the original bean's property 
 <pre>`ConfigurationPropertiesBeanContext ctx = ...;
   Object initializedBean = ctx.getInitializedBean();
 `</pre>
+
+## See Also
+
+- `ConfigurationProperties`
+- `org.springframework.boot.context.properties.bind.JavaBeanBinder`
+- `org.springframework.boot.context.properties.bind.JavaBeanBinder.BeanProperty`
 
 ---
 
