@@ -163,6 +163,7 @@ import io.microsphere.spring.boot.context.properties.bind.util.BindUtils;
 | `isBoundProperty` | Checks if the given `BindContext` represents a bound property. |
 | `bind` | Bind configuration properties to a target type using the provided environment and property name prefix. |
 | `bind` | Bind configuration properties to a target type using the provided properties map and property name prefix. |
+| `getBindConstructor` | Return the bind constructor to use for the given bindable, or `null` if |
 
 ### Method Details
 
@@ -245,6 +246,15 @@ Bind configuration properties to a target type using the provided properties map
 ### Example Usage
 #### Example 1: Basic usage with Map
 <pre>{@code
+
+#### `getBindConstructor`
+
+```java
+public static Constructor<?> getBindConstructor(Bindable<?> bindable, boolean isNestedConstructorBinding)
+```
+
+Return the bind constructor to use for the given bindable, or `null` if
+constructor binding is not supported.
 
 ## See Also
 
