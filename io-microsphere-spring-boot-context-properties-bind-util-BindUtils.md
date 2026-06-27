@@ -160,7 +160,7 @@ import io.microsphere.spring.boot.context.properties.bind.util.BindUtils;
 |--------|-------------|
 | `isConfigurationPropertiesBean` | Checks if the given `Bindable` target and `BindContext` represent a bean |
 | `isConfigurationPropertiesBean` | Checks if the given `BindContext` represents a bean annotated with `ConfigurationProperties` |
-| `isBoundProperty` | Checks if the given `BindContext` represents a bound property. |
+| `isBoundProperty` | Checks if the given `BindContext` represents a bound property at a nested level. |
 | `bind` | Bind configuration properties to a target type using the provided environment and property name prefix. |
 | `bind` | Bind configuration properties to a target type using the provided properties map and property name prefix. |
 | `getBindConstructor` | Return the bind constructor to use for the given bindable, or `null` if |
@@ -208,7 +208,7 @@ at the root binding level (depth = 0).
 public static boolean isBoundProperty(BindContext context)
 ```
 
-Checks if the given `BindContext` represents a bound property.
+Checks if the given `BindContext` represents a bound property at a nested level.
 
 ### Example Usage
 #### Example 1: Should return true
