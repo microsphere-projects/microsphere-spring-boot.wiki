@@ -93,7 +93,24 @@ Set<String> excluded =
   excluded.forEach(cls -> System.out.println("Excluded: " + cls));
 ```
 
+#### `addClasses`
+
+```java
+ExcludedAutoConfigurationClassPropertySource source =
+      ExcludedAutoConfigurationClassPropertySource.get(environment);
+  source.addClasses(Arrays.asList(
+      "com.example.FooAutoConfiguration",
+      "com.example.BarAutoConfiguration"
+  ));
+```
+
 #### `getOrder`
+
+```java
+ConfigurableAutoConfigurationImportFilter filter = new ConfigurableAutoConfigurationImportFilter();
+  filter.setEnvironment(environment);
+  boolean excluded = filter.isExcluded("com.example.FooAutoConfiguration");
+```
 
 ```java
 int order = filter.getOrder();
@@ -135,8 +152,8 @@ import io.microsphere.spring.boot.autoconfigure.ConfigurableAutoConfigurationImp
 | `addExcludedAutoConfigurationClasses` | Add one or more class names to exclude Spring Boot Auto-Configuration |
 | `addExcludedAutoConfigurationClasses` | Add the class names to exclude Spring Boot Auto-Configuration |
 | `getProperty` |  |
-| `addClasses` |  |
-| `getOrder` | Returns the order of this filter. Uses `Ordered#HIGHEST_PRECEDENCE` + 99 to |
+| `addClasses` | Adds the given auto-configuration class names to the exclusion set. |
+| `getOrder` | Checks whether the given auto-configuration class name is in the exclusion set. |
 
 ### Method Details
 
@@ -209,18 +226,35 @@ public static void addExcludedAutoConfigurationClasses(Environment environment, 
 
 Add the class names to exclude Spring Boot Auto-Configuration
 
+#### `addClasses`
+
+```java
+public void addClasses(Iterable<String> classNames)
+```
+
+Adds the given auto-configuration class names to the exclusion set.
+
+### Example Usage
+<pre>`ExcludedAutoConfigurationClassPropertySource source =
+      ExcludedAutoConfigurationClassPropertySource.get(environment);
+  source.addClasses(Arrays.asList(
+      "com.example.FooAutoConfiguration",
+      "com.example.BarAutoConfiguration"
+  ));
+`</pre>
+
 #### `getOrder`
 
 ```java
 public int getOrder()
 ```
 
-Returns the order of this filter. Uses `Ordered#HIGHEST_PRECEDENCE` + 99 to
-ensure it runs early in the auto-configuration import filtering chain.
+Checks whether the given auto-configuration class name is in the exclusion set.
 
 ### Example Usage
-<pre>`int order = filter.getOrder();
-  // returns Ordered.HIGHEST_PRECEDENCE + 99
+<pre>`ConfigurableAutoConfigurationImportFilter filter = new ConfigurableAutoConfigurationImportFilter();
+  filter.setEnvironment(environment);
+  boolean excluded = filter.isExcluded("com.example.FooAutoConfiguration");
 `</pre>
 
 ---
