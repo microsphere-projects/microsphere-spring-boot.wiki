@@ -12,7 +12,7 @@ the `ConfigurationPropertiesBeanPropertyChangedEvent`
 ### Declaration
 
 ```java
-public class EventPublishingConfigurationPropertiesBeanPropertyChangedListener implements BindListener, BeanFactoryPostProcessor, ApplicationContextAware, SmartInitializingSingleton
+public class EventPublishingConfigurationPropertiesBeanPropertyChangedListener implements BindListener, ApplicationContextAware, InitializingBean, SmartInitializingSingleton
 ```
 
 **Author:** Mercy
@@ -31,44 +31,6 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
-
-## Examples
-
-### Method Examples
-
-#### `postProcessBeanFactory`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener =
-      new EventPublishingConfigurationPropertiesBeanPropertyChangedListener();
-  listener.postProcessBeanFactory(beanFactory);
-```
-
-#### `setApplicationContext`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener =
-      new EventPublishingConfigurationPropertiesBeanPropertyChangedListener();
-  listener.setApplicationContext(applicationContext);
-```
-
-#### `afterSingletonsInstantiated`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  // Called automatically by the Spring container
-  listener.afterSingletonsInstantiated();
-  assertTrue(listener.isBound());
-```
-
-#### `isBound`
-
-```java
-EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  if (listener.isBound()) {
-      // Property changes will now be published as events
-  }
-```
 
 ## Usage
 
@@ -100,8 +62,8 @@ import io.microsphere.spring.boot.context.properties.bind.EventPublishingConfigu
 |--------|-------------|
 | `onStart` | Handles the start of a binding operation. During initial binding, initializes the |
 | `onSuccess` | Handles a successful binding operation. After initial binding is complete, detects property |
-| `postProcessBeanFactory` | Sets a property on the `ConfigurationPropertiesBeanContext` when a bound property |
-| `setApplicationContext` | Sets the `ApplicationContext`, which must be a `ConfigurableApplicationContext`, |
+| `setApplicationContext` | Sets a property on the `ConfigurationPropertiesBeanContext` when a bound property |
+| `afterPropertiesSet` |  |
 | `afterSingletonsInstantiated` | Called after all singleton beans have been instantiated, marking that initial binding |
 | `isBound` | Returns whether the initial binding of all singleton beans has been completed. |
 
@@ -125,29 +87,14 @@ public void onSuccess(ConfigurationPropertyName name, Bindable<?> target, BindCo
 Handles a successful binding operation. After initial binding is complete, detects property
 changes and publishes `ConfigurationPropertiesBeanPropertyChangedEvent`s.
 
-#### `postProcessBeanFactory`
-
-```java
-public void postProcessBeanFactory(ConfigurableListableBeanFactory beanFactory)
-```
-
-Sets a property on the `ConfigurationPropertiesBeanContext` when a bound property
-change is detected. Publishes an event if the value has changed.
-
 #### `setApplicationContext`
 
 ```java
 public void setApplicationContext(ApplicationContext context)
 ```
 
-Sets the `ApplicationContext`, which must be a `ConfigurableApplicationContext`,
-for publishing property change events.
-
-### Example Usage
-<pre>`EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener =
-      new EventPublishingConfigurationPropertiesBeanPropertyChangedListener();
-  listener.setApplicationContext(applicationContext);
-`</pre>
+Sets a property on the `ConfigurationPropertiesBeanContext` when a bound property
+change is detected. Publishes an event if the value has changed.
 
 #### `afterSingletonsInstantiated`
 
@@ -158,13 +105,6 @@ public void afterSingletonsInstantiated()
 Called after all singleton beans have been instantiated, marking that initial binding
 is complete. Subsequent binding operations will detect and publish property changes.
 
-### Example Usage
-<pre>`EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  // Called automatically by the Spring container
-  listener.afterSingletonsInstantiated();
-  assertTrue(listener.isBound());
-`</pre>
-
 #### `isBound`
 
 ```java
@@ -172,13 +112,6 @@ public boolean isBound()
 ```
 
 Returns whether the initial binding of all singleton beans has been completed.
-
-### Example Usage
-<pre>`EventPublishingConfigurationPropertiesBeanPropertyChangedListener listener = ...;
-  if (listener.isBound()) {
-      // Property changes will now be published as events
-  `
-}</pre>
 
 ## See Also
 
