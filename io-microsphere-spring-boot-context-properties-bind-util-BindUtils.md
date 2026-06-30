@@ -19,7 +19,7 @@ public abstract class BindUtils implements Utils
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.26-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -163,6 +163,8 @@ import io.microsphere.spring.boot.context.properties.bind.util.BindUtils;
 | `isBoundProperty` | Checks if the given `BindContext` represents a bound property at a nested level. |
 | `bind` | Bind configuration properties to a target type using the provided environment and property name prefix. |
 | `bind` | Bind configuration properties to a target type using the provided properties map and property name prefix. |
+| `getBindConstructor` | Return the bind constructor to use for the given bean type, or `null` if |
+| `getBindConstructor` |  |
 | `getBindConstructor` | Return the bind constructor to use for the given bindable, or `null` if |
 
 ### Method Details
@@ -246,6 +248,15 @@ Bind configuration properties to a target type using the provided properties map
 ### Example Usage
 #### Example 1: Basic usage with Map
 <pre>{@code
+
+#### `getBindConstructor`
+
+```java
+public static Constructor<?> getBindConstructor(ResolvableType beanType)
+```
+
+Return the bind constructor to use for the given bean type, or `null` if
+constructor binding is not supported.
 
 #### `getBindConstructor`
 

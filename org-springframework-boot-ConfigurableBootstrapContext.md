@@ -20,7 +20,7 @@ public interface ConfigurableBootstrapContext extends BootstrapRegistry, Bootstr
 ## Version Information
 
 - **Introduced in:** `2.4.0`
-- **Current Project Version:** `0.2.26-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
