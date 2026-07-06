@@ -5,6 +5,7 @@
 - [ActuatorAutoConfiguration](io-microsphere-spring-boot-actuate-autoconfigure-ActuatorAutoConfiguration)
 - [ActuatorEndpointsAutoConfiguration](io-microsphere-spring-boot-actuate-autoconfigure-ActuatorEndpointsAutoConfiguration)
 - [ArtifactsEndpoint](io-microsphere-spring-boot-actuate-endpoint-ArtifactsEndpoint)
+- [ConditionalOnActuatorEndpointPresent](io-microsphere-spring-boot-actuate-condition-ConditionalOnActuatorEndpointPresent)
 - [ConditionalOnConfigurationProcessorPresent](io-microsphere-spring-boot-actuate-condition-ConditionalOnConfigurationProcessorPresent)
 - [ConfigurationMetadataEndpoint](io-microsphere-spring-boot-actuate-endpoint-ConfigurationMetadataEndpoint)
 - [ConfigurationPropertiesEndpoint](io-microsphere-spring-boot-actuate-endpoint-ConfigurationPropertiesEndpoint)
@@ -73,6 +74,12 @@
 - [SpringApplicationUtils](io-microsphere-spring-boot-util-SpringApplicationUtils)
 - [SpringBootPropertyConstants](io-microsphere-spring-boot-constants-SpringBootPropertyConstants)
 - [SpringBootVersion](io-microsphere-spring-boot-SpringBootVersion)
+
+**spring-boot-test**
+
+- [AbstractAutoConfigurationTest](io-microsphere-spring-boot-test-AbstractAutoConfigurationTest)
+- [AutoConfigurationTest](io-microsphere-spring-boot-test-AutoConfigurationTest)
+- [WebAutoConfigurationTest](io-microsphere-spring-boot-test-WebAutoConfigurationTest)
 
 **spring-boot-webflux**
 

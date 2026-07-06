@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 ## Project Information
 
-- **Current Version:** `0.2.28-SNAPSHOT`
+- **Current Version:** `0.2.29-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring-boot](https://github.com/microsphere-projects/microsphere-spring-boot)
@@ -24,6 +24,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 **`io.microsphere.spring.boot.actuate.condition`**
 
+- 🏷️ [ConditionalOnActuatorEndpointPresent](io-microsphere-spring-boot-actuate-condition-ConditionalOnActuatorEndpointPresent) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnConfigurationProcessorPresent](io-microsphere-spring-boot-actuate-condition-ConditionalOnConfigurationProcessorPresent) - Annotation - Since 1.0.0
 
 **`io.microsphere.spring.boot.actuate.constants`**
@@ -177,6 +178,14 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 **`io.microsphere.spring.boot.util`**
 
 - 📦 [SpringApplicationUtils](io-microsphere-spring-boot-util-SpringApplicationUtils) - Class - Since 1.0.0
+
+### microsphere-spring-boot-test
+
+**`io.microsphere.spring.boot.test`**
+
+- 📦 [AbstractAutoConfigurationTest](io-microsphere-spring-boot-test-AbstractAutoConfigurationTest) - Class - Since 1.0.0
+- 📦 [AutoConfigurationTest](io-microsphere-spring-boot-test-AutoConfigurationTest) - Class - Since 1.0.0
+- 📦 [WebAutoConfigurationTest](io-microsphere-spring-boot-test-WebAutoConfigurationTest) - Class - Since 1.0.0
 
 ### microsphere-spring-boot-webflux
 
