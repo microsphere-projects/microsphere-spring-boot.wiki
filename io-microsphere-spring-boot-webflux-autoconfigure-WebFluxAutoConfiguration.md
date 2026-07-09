@@ -16,8 +16,8 @@ public class WebFluxAutoConfiguration
 
 ## Version Information
 
-- **Introduced in:** `0.2.30-SNAPSHOT` (current)
-- **Current Project Version:** `0.2.30-SNAPSHOT`
+- **Introduced in:** `0.2.31-SNAPSHOT` (current)
+- **Current Project Version:** `0.2.31-SNAPSHOT`
 
 ## Version Compatibility
 
