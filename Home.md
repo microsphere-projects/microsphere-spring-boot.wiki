@@ -185,6 +185,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 - 📦 [AbstractAutoConfigurationTest](io-microsphere-spring-boot-test-AbstractAutoConfigurationTest) - Class - Since 1.0.0
 - 📦 [AutoConfigurationTest](io-microsphere-spring-boot-test-AutoConfigurationTest) - Class - Since 1.0.0
+- 📦 [ReactiveWebAutoConfigurationTest](io-microsphere-spring-boot-test-ReactiveWebAutoConfigurationTest) - Class - Since 1.0.0
 - 📦 [WebAutoConfigurationTest](io-microsphere-spring-boot-test-WebAutoConfigurationTest) - Class - Since 1.0.0
 
 ### microsphere-spring-boot-webflux

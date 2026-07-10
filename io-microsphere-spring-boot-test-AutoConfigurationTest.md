@@ -6,12 +6,12 @@
 
 ## Overview
 
-Abstract class for auto-configuration class tests
+Abstract class for the standard, non-web environment auto-configuration class tests
 
 ### Declaration
 
 ```java
-public abstract class AutoConfigurationTest<A> extends AbstractAutoConfigurationTest<A>
+public abstract class AutoConfigurationTest<A> extends AbstractAutoConfigurationTest<A, ApplicationContextRunner>
 ```
 
 **Author:** Mercy
@@ -53,18 +53,9 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.spring.boot.test.AutoConfigurationTest;
 ```
 
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `assertAutoConfiguredClass` |  |
-| `assertDisabledProperty` |  |
-| `assertFilteredClass` |  |
-
 ## See Also
 
+- `AbstractAutoConfigurationTest`
 - `ApplicationContextRunner`
 - `SpringBootTest`
 

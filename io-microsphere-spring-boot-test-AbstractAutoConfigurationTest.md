@@ -6,12 +6,12 @@
 
 ## Overview
 
-Abstract class for auto-configuration class tests
+Abstract class for auto-configuration class tests based on `AbstractApplicationContextRunner`
 
 ### Declaration
 
 ```java
-public abstract class AbstractAutoConfigurationTest<A>
+public abstract class AbstractAutoConfigurationTest<A, R extends AbstractApplicationContextRunner>
 ```
 
 **Author:** Mercy
@@ -55,7 +55,9 @@ import io.microsphere.spring.boot.test.AbstractAutoConfigurationTest;
 
 ## See Also
 
+- `AbstractApplicationContextRunner`
 - `AutoConfigurationTest`
+- `WebAutoConfigurationTest`
 
 ---
 

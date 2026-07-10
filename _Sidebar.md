@@ -79,6 +79,7 @@
 
 - [AbstractAutoConfigurationTest](io-microsphere-spring-boot-test-AbstractAutoConfigurationTest)
 - [AutoConfigurationTest](io-microsphere-spring-boot-test-AutoConfigurationTest)
+- [ReactiveWebAutoConfigurationTest](io-microsphere-spring-boot-test-ReactiveWebAutoConfigurationTest)
 - [WebAutoConfigurationTest](io-microsphere-spring-boot-test-WebAutoConfigurationTest)
 
 **spring-boot-webflux**

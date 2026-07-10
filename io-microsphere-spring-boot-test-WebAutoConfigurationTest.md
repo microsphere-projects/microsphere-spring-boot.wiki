@@ -6,12 +6,12 @@
 
 ## Overview
 
-Abstract class for auto-configuration class tests
+Abstract class for a Servlet based auto-configuration class tests
 
 ### Declaration
 
 ```java
-public abstract class WebAutoConfigurationTest<A> extends AbstractAutoConfigurationTest<A>
+public abstract class WebAutoConfigurationTest<A> extends AbstractAutoConfigurationTest<A, WebApplicationContextRunner>
 ```
 
 **Author:** Mercy
@@ -53,19 +53,10 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.spring.boot.test.WebAutoConfigurationTest;
 ```
 
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `assertAutoConfiguredClass` |  |
-| `assertDisabledProperty` |  |
-| `assertFilteredClass` |  |
-
 ## See Also
 
-- `ApplicationContextRunner`
+- `AbstractAutoConfigurationTest`
+- `WebApplicationContextRunner`
 - `SpringBootTest`
 
 ---
