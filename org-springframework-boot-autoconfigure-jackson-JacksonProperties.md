@@ -19,7 +19,7 @@ public class JacksonProperties
 ## Version Information
 
 - **Introduced in:** `1.2.0`
-- **Current Project Version:** `0.2.31-SNAPSHOT`
+- **Current Project Version:** `0.2.32-SNAPSHOT`
 
 ## Version Compatibility
 

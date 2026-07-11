@@ -19,7 +19,7 @@ public class OriginTrackedConfigurationPropertyInitializer extends ConfigurableA
 ## Version Information
 
 - **Introduced in:** `ApplicationContextInitializer`
-- **Current Project Version:** `0.2.31-SNAPSHOT`
+- **Current Project Version:** `0.2.32-SNAPSHOT`
 
 ## Version Compatibility
 
