@@ -16,8 +16,8 @@ public class WebMvcAutoConfiguration
 
 ## Version Information
 
-- **Introduced in:** `0.2.32-SNAPSHOT` (current)
-- **Current Project Version:** `0.2.32-SNAPSHOT`
+- **Introduced in:** `0.2.33-SNAPSHOT` (current)
+- **Current Project Version:** `0.2.33-SNAPSHOT`
 
 ## Version Compatibility
 

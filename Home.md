@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring Boot** wiki! This documentation is auto-gene
 
 ## Project Information
 
-- **Current Version:** `0.2.32-SNAPSHOT`
+- **Current Version:** `0.2.33-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring-boot](https://github.com/microsphere-projects/microsphere-spring-boot)

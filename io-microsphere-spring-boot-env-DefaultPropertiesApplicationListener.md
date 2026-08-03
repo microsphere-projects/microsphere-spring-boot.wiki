@@ -39,7 +39,7 @@ public class DefaultPropertiesApplicationListener implements ApplicationListener
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.32-SNAPSHOT`
+- **Current Project Version:** `0.2.33-SNAPSHOT`
 
 ## Version Compatibility
 
