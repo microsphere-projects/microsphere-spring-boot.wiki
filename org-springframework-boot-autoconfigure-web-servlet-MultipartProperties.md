@@ -35,7 +35,7 @@ public class MultipartProperties
 ## Version Information
 
 - **Introduced in:** `2.0.0`
-- **Current Project Version:** `0.2.33-SNAPSHOT`
+- **Current Project Version:** `0.2.35-SNAPSHOT`
 
 ## Version Compatibility
 
